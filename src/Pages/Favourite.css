@@ -1,0 +1,70 @@
+.favourite-page {
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c850c0, #4158d0, #ffcc70);
+  color: white;
+}
+
+.favourite-page h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.favorites-empty {
+  margin-top: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.favorites-empty h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.favorites-empty p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+.favorites-empty a {
+  color: #ffcc70;
+  text-decoration: underline;
+}
+
+.favourite-page .navbar {
+  padding: 25px 100px; /* extra wide look */
+  background: rgba(0, 0, 0, 0.6);
+}
+.favourite-page .navbar a {
+  color: white;
+  font-weight: 600;
+}
+.favourite-page .navbar a:hover {
+  color: #ffcc70;
+}
+.favourite-page .navbar .logo {
+  height: 50px;
+}
+.favourite-page .navbar .nav-links a {
+  margin-left: 30px;
+  font-size: 1.1rem;
+}
+.favourite-page .navbar .nav-links a:first-child {
+  margin-left: 0;
+}
+.favourite-page .navbar .nav-links a.active {
+  color: #ffcc70;
+}
+.favourite-page .navbar .nav-links a.active:hover {
+  color: #ffd580;
+}

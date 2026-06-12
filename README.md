@@ -1,3 +1,46 @@
+# Movie Explorer App
+
+A web application that allows users to search for movies, view detailed movie information, and create a personalized list of favorite movies.
+
+## Features
+
+* Search for movies using a movie database API
+* View movie details including posters, ratings, release dates, and descriptions
+* Add movies to a favorites list
+* Remove movies from the favorites list
+* Dynamic movie loading from an external API
+* Responsive and user-friendly interface
+
+## Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+* jQuery
+* Movie Database API
+
+## How It Works
+
+The application retrieves movie data from an external movie API using an API key. Users can search for any movie, browse the results, and view detailed information. Favorite movies can be saved to a personal list for quick access.
+
+## Skills Demonstrated
+
+* API Integration
+* Asynchronous JavaScript (AJAX/Fetch)
+* DOM Manipulation
+* Event Handling
+* Data Management
+* User Interface Design
+
+## Future Improvements
+
+* User authentication
+* Persistent favorites using a database
+* Movie recommendations
+* Watchlist functionality
+* Advanced filtering and sorting
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
